@@ -175,4 +175,4 @@ R      = 1 / (1 + dep_z)         # 落在 (0,1]，越接近 1 越抗
 
 ---
 
-**维护者**：[你的 GitHub 用户名] · 问题请开 [Issue](../../issues)
+**维护者**：[@ly-cj](https://github.com/ly-cj) · 问题请开 [Issue](https://github.com/ly-cj/runoff-resilience-paper/issues)
