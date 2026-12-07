@@ -1,0 +1,12 @@
+# 统一换行符，避免 Windows/Linux 来回改动产生无意义的 diff
+* text=auto eol=lf
+
+# 这些是二进制，git 不要尝试做文本合并
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+
+# CSV 在 diff 里按行显示，方便在 GitHub 网页上看改动
+*.csv text eol=lf

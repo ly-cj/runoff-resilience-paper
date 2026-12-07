@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Runoff Resilience Geometry: resistance and recovery under disturbance events"
+abstract: "R code computing Budyko-framework resistance and recovery time per disturbance event, with basin-level typing on the resilience plane."
+version: 0.1.0
+date-released: 2026-12-07
+license: MIT
+type: software
+
+authors:
+  - family-names: "Liu"
+    given-names: "Wenqian"
+
+# 论文见刊或上预印本后，取消注释并填入实际信息：
+# preferred-citation:
+#   type: article
+#   title: "Geometric characterization of hydrological resilience under disturbance events"
+#   authors:
+#     - family-names: "Liu"
+#       given-names: "Wenqian"
+#   journal: "Journal Name"
+#   year: 2026
+#   doi: "10.xxxx/xxxxx"
